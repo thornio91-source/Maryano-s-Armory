@@ -1,0 +1,222 @@
+{
+  "697000000000000000000001": {
+    "itemTplToClone": "606dae0ab0e443224b421bb7",
+    "parentId": "5447b5f14bdc2d61278b4567",
+    "handbookParentId": "5b5f794b86f77409407a7f92",
+    "handbookPriceRoubles": 135000,
+    "fleaPriceRoubles": 165000,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "MP-155 .700 Nitro Express Heavy Cannon",
+        "shortName": "MP-155 .700",
+        "description": "Reinforced semi-automatic MP-155 shotgun converted into a massive .700 Nitro Express big-game elephant cannon. Absolute devastation at close range."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "ammoCaliber": ".700 Nitro Express",
+      "defAmmo": "dcbc76154efbfbc64506f30e",
+      "defMagType": "697000000000000000000002",
+      "RecoilForceUp": 265,
+      "RecoilForceBack": 540,
+      "Ergonomics": 36,
+      "Chambers": [
+        {
+          "_id": "697000000000000000000004",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "697000000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "dcbc76154efbfbc64506f30e",
+                  "2469576cb545e234792b3d35",
+                  "25c870f3b572c2f2db00bfb8",
+                  "6910e1cbbd20f63a9791742e"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "606dae0ab0e443224b421bb9",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_barrel",
+          "_parent": "697000000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6076c1b9f2cb2e02a42acedc"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "606dae0ab0e443224b421bba",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_handguard",
+          "_parent": "697000000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "607d5aa50494a626335e12ed",
+                  "606ee5c81246154cad35d65e"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "606dae0ab0e443224b421bbb",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "697000000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "697000000000000000000002",
+                  "697000000000000000000003"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "606dae0ab0e443224b421bbc",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock",
+          "_parent": "697000000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "607d5a891246154cad35d6aa",
+                  "606eef46232e5a31c233d500"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "606dae0ab0e443224b421bbd",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount",
+          "_parent": "697000000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "55d48a634bdc2d8b2f8b456a",
+                  "60785ce5132d4d12c81fd918"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    }
+  },
+  "697000000000000000000002": {
+    "itemTplToClone": "6076c87f232e5a31c233d50e",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 8000,
+    "fleaPriceRoubles": 10000,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "MP-155 .700 Nitro Express 6-round magazine tube",
+        "shortName": "MP-155 .700 6",
+        "description": "Reinforced 6-round tubular magazine adapted to hold massive .700 Nitro Express cartridges in the MP-155 .700."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "697000000000000000000005",
+          "_max_count": 6,
+          "_name": "cartridges",
+          "_parent": "697000000000000000000002",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "dcbc76154efbfbc64506f30e",
+                  "2469576cb545e234792b3d35",
+                  "25c870f3b572c2f2db00bfb8",
+                  "6910e1cbbd20f63a9791742e"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    }
+  },
+  "697000000000000000000003": {
+    "itemTplToClone": "5882163e24597758206fee8c",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 14500,
+    "fleaPriceRoubles": 18000,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "MP-155 .700 Nitro Express 8-round extended magazine tube",
+        "shortName": "MP-155 .700 8",
+        "description": "Extended 8-round tubular magazine adapted to hold .700 Nitro Express cartridges in the MP-155 .700."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "697000000000000000000006",
+          "_max_count": 8,
+          "_name": "cartridges",
+          "_parent": "697000000000000000000003",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "dcbc76154efbfbc64506f30e",
+                  "2469576cb545e234792b3d35",
+                  "25c870f3b572c2f2db00bfb8",
+                  "6910e1cbbd20f63a9791742e"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    }
+  }
+}

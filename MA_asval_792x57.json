@@ -1,0 +1,316 @@
+{
+  "697920000000000000000001": {
+    "itemTplToClone": "57c44b372459772d2b39b8ce",
+    "parentId": "5447b5f14bdc2d61278b4567",
+    "handbookParentId": "5b5f78fc86f77409407a7f90",
+    "handbookPriceRoubles": 165000,
+    "fleaPriceRoubles": 195000,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "AS VAL 7.92x57mm Mauser Full-Power Assault Rifle",
+        "shortName": "AS VAL 7.92",
+        "description": "Heavily reinforced custom AS VAL integrally suppressed rifle rechambered for the legendary full-power 7.92x57mm Mauser cartridge. Brutal kinetic energy in a stealthy package."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "ammoCaliber": "7.92x57mm Mauser",
+      "defAmmo": "6861847dfd5210a3e64677a3",
+      "defMagType": "697920000000000000000002",
+      "bFirerate": 750,
+      "SingleFireRate": 750,
+      "RecoilForceUp": 130,
+      "RecoilForceBack": 360,
+      "Ergonomics": 55,
+      "Chambers": [
+        {
+          "_id": "697920000000000000000004",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "697920000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6861847dfd5210a3e64677a3",
+                  "682e8c4bc098b59f14dde097",
+                  "66d0c1319aba7b6bff460a37"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "57c44cb62459772d2d75e37f",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "697920000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "57c44dd02459772d2e0ae249",
+                  "57838c962459774a1651ec63"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "57c44ce02459772d2b39b8d4",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_reciever",
+          "_parent": "697920000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "57c44f4f2459772d2c627113",
+                  "578395402459774a256959b5"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "57c44cec2459772d303d899c",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "697920000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "697920000000000000000002",
+                  "697920000000000000000003"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "57c44cf92459772d2b39b8d5",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_pistol_grip",
+          "_parent": "697920000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a69a2ed8dc32e000d46d1f1",
+                  "57c44fa82459772d2d75e415",
+                  "6565b91666492762f5029c0b"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "57c44d062459772d28133242",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock",
+          "_parent": "697920000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "57c450252459772d28133253"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "57c44d162459772d2f482f38",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_charge",
+          "_parent": "697920000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6130ca3fd92c473c77020dbd",
+                  "5648ac824bdc2ded0b8b457d"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "57c452612459772d2d75e495",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_004",
+          "_parent": "697920000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5947db3f86f77447880cf76f",
+                  "6113d6c3290d254f5e6b27db",
+                  "57486e672459770abd687134",
+                  "618a5d5852ecee1505530b2a",
+                  "5cf638cbd7f00c06595bc936",
+                  "5a7c74b3e899ef0014332c29",
+                  "591ee00d86f774592f7b841e",
+                  "5e569a2e56edd02abe09f280",
+                  "5d0a29ead7ad1a0026013f27",
+                  "618a75c9a3884f56c957ca1b",
+                  "57acb6222459771ec34b5cb0",
+                  "5c61a40d2e2216001403158d",
+                  "5c90c3622e221601da359851",
+                  "638db77630c4240f9e06f8b6",
+                  "6544d4187c5457729210d277",
+                  "65f1b1176dbd6c5ba2082eed"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "57c4526f2459772d291a83e9",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_000",
+          "_parent": "697920000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c82342f2e221644f31c060e",
+                  "576fd4ec2459777f0b518431",
+                  "5c82343a2e221644f31c0611",
+                  "5dff8db859400025ea5150d4",
+                  "67069c8cee8138ed2f05ad34",
+                  "67069cbbb29a2cd33803338c"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6511786c1b90b4fc77015073",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_handguard",
+          "_parent": "697920000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "651178336cad06c37c049eb4",
+                  "6565bb7eb4b12a56eb04b084"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        }
+      ]
+    }
+  },
+  "697920000000000000000002": {
+    "itemTplToClone": "57838f9f2459774a150289a0",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 9000,
+    "fleaPriceRoubles": 11500,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "AS VAL 7.92x57mm Mauser 25-round magazine",
+        "shortName": "VAL 7.92 20",
+        "description": "Reinforced 25-round polymer magazine modified to feed full-power 7.92x57mm Mauser cartridges into the AS VAL."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "697920000000000000000005",
+          "_max_count": 25,
+          "_name": "cartridges",
+          "_parent": "697920000000000000000002",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6861847dfd5210a3e64677a3",
+                  "682e8c4bc098b59f14dde097",
+                  "66d0c1319aba7b6bff460a37"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    }
+  },
+  "697920000000000000000003": {
+    "itemTplToClone": "5a9e81fba2750c00164f6b11",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 16000,
+    "fleaPriceRoubles": 20000,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "AS VAL / SR-3M 7.92x57mm Mauser 40-round magazine",
+        "shortName": "VAL 7.92 40",
+        "description": "Extended 40-round steel magazine adapted to feed full-power 7.92x57mm Mauser cartridges into the AS VAL."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "697920000000000000000006",
+          "_max_count": 40,
+          "_name": "cartridges",
+          "_parent": "697920000000000000000003",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6861847dfd5210a3e64677a3",
+                  "682e8c4bc098b59f14dde097",
+                  "66d0c1319aba7b6bff460a37"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    }
+  }
+}

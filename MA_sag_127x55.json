@@ -1,0 +1,269 @@
+{
+  "691270000000000000000001": {
+    "itemTplToClone": "628b9c37a733087d0d7fe84b",
+    "parentId": "5447b6194bdc2d67278b4567",
+    "handbookParentId": "5b5f78e986f77447ed5636b1",
+    "handbookPriceRoubles": 155000,
+    "fleaPriceRoubles": 185000,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "SAG AK-127 Vykhlop 12.7x55mm Short Carbine",
+        "shortName": "SAG 12.7x55",
+        "description": "Custom-built carbine rechambered for the massive 12.7x55mm STs-130 subsonic sniper cartridge. Combines surgical MOA accuracy with devastating heavy-caliber stopping power."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "ammoCaliber": "12.7x55mm STs-130",
+      "defAmmo": "6ab04b7fb07a9b85e5577d03",
+      "defMagType": "691270000000000000000002",
+      "RecoilForceUp": 135,
+      "RecoilForceBack": 370,
+      "Ergonomics": 54,
+      "Chambers": [
+        {
+          "_id": "691270000000000000000004",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "691270000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6ab04b7fb07a9b85e5577d03",
+                  "6ab04c9ab07a9b85e5577d06"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "628b9c37a733087d0d7fe84d",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_gas_block",
+          "_parent": "691270000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "628b8d83717774443b15e248"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "628b9c37a733087d0d7fe84e",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "691270000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5ac72e945acfc43f3b691116",
+                  "5ac7655e5acfc40016339a19",
+                  "5649aa744bdc2ded0b8b457e",
+                  "5f633f791b231926f2329f13",
+                  "5943eeeb86f77412d6384f6b",
+                  "5cc9a96cd7f00c011c04e04a",
+                  "615d8f5dd92c473c770212ef",
+                  "5649ab884bdc2ded0b8b457f",
+                  "57dc324a24597759501edc20",
+                  "59bffc1f86f77435b128b872",
+                  "593d493f86f7745e6b2ceb22",
+                  "564caa3d4bdc2d17108b458e",
+                  "57ffb0e42459777d047111c5",
+                  "5e21ca18e4d47f0da15e77dd"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "628b9c37a733087d0d7fe84f",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_pistol_grip",
+          "_parent": "691270000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5f6341043ada5942720e2dc5",
+                  "6087e663132d4d12c81fd96b",
+                  "623c3be0484b5003161840dc",
+                  "5beec8ea0db834001a6f9dbf",
+                  "5649ad3f4bdc2df8348b4585",
+                  "5649ade84bdc2d1b2b8b4587",
+                  "59e62cc886f77440d40b52a1",
+                  "5a0071d486f77404e23a12b2",
+                  "57e3dba62459770f0c32322b",
+                  "5cf54404d7f00c108840b2ef",
+                  "5e2192a498a36665e8337386",
+                  "5b30ac585acfc433000eb79c",
+                  "59e6318286f77444dd62c4cc",
+                  "5cf50850d7f00c056e24104c",
+                  "5cf508bfd7f00c056e24104e",
+                  "628a664bccaab13006640e47",
+                  "628c9ab845c59e5b80768a81",
+                  "5947f92f86f77427344a76b1",
+                  "5947fa2486f77425b47c1a9b",
+                  "5c6bf4aa2e2216001219b0ae",
+                  "5649ae4a4bdc2d1b2b8b4588",
+                  "5998517986f7746017232f7e",
+                  "63f4da90f31d4a33b87bd054",
+                  "648ae3e356c6310a830fc291",
+                  "651580dc71a4f10aec4b6056"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "628b9c37a733087d0d7fe850",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock_000",
+          "_parent": "691270000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "628b9a40717774443b15e9f2"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "628b9c37a733087d0d7fe851",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "691270000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "691270000000000000000002",
+                  "691270000000000000000003"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "628b9c37a733087d0d7fe852",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_charge",
+          "_parent": "691270000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6130ca3fd92c473c77020dbd",
+                  "5648ac824bdc2ded0b8b457d"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    }
+  },
+  "691270000000000000000002": {
+    "itemTplToClone": "564ca99c4bdc2d16268b4589",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 7500,
+    "fleaPriceRoubles": 9500,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "SAG AK-127 12.7x55mm 10-round magazine",
+        "shortName": "SAG 12.7 10",
+        "description": "Compact 10-round polymer magazine modified to feed 12.7x55mm STs-130 sniper cartridges into the SAG AK-127 Vykhlop."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "691270000000000000000005",
+          "_max_count": 10,
+          "_name": "cartridges",
+          "_parent": "691270000000000000000002",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6ab04b7fb07a9b85e5577d03",
+                  "6ab04c9ab07a9b85e5577d06"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    }
+  },
+  "691270000000000000000003": {
+    "itemTplToClone": "55d480c04bdc2d1d4e8b456a",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 14000,
+    "fleaPriceRoubles": 18000,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "SAG AK-127 12.7x55mm 20-round magazine",
+        "shortName": "SAG 12.7 20",
+        "description": "Extended 20-round polymer magazine adapted to feed 12.7x55mm STs-130 sniper cartridges into the SAG AK-127 Vykhlop."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "691270000000000000000006",
+          "_max_count": 20,
+          "_name": "cartridges",
+          "_parent": "691270000000000000000003",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6ab04b7fb07a9b85e5577d03",
+                  "6ab04c9ab07a9b85e5577d06"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    }
+  }
+}

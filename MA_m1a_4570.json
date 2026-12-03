@@ -1,0 +1,230 @@
+{
+  "694570000000000000000001": {
+    "itemTplToClone": "5aafa857e5b5b00018480968",
+    "parentId": "5447b6194bdc2d67278b4567",
+    "handbookParentId": "5b5f78e986f77447ed5636b1",
+    "handbookPriceRoubles": 125000,
+    "fleaPriceRoubles": 150000,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "Springfield Armory M1A .45-70 Government",
+        "shortName": "M1A .45-70",
+        "description": "Heavy-duty custom Springfield Armory M1A rifle rechambered in the classic .45-70 Government big-bore cartridge. Pure American stopping power."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "ammoCaliber": ".45-70 Government",
+      "defAmmo": "4c22baa7918ff03793b0a92f",
+      "defMagType": "694570000000000000000002",
+      "RecoilForceUp": 155,
+      "RecoilForceBack": 430,
+      "Ergonomics": 40,
+      "Chambers": [
+        {
+          "_id": "694570000000000000000004",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "694570000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "4c22baa7918ff03793b0a92f",
+                  "8d02a933231150ef18c66c1b",
+                  "1a1ce7b91d8f4d47e299b78a",
+                  "b95bf5b62d684bc1a5666f54",
+                  "9d192e1e08e9cdec89c586b4",
+                  "a2706c278469074839aad6b0"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "5aafa857e5b5b0001848096b",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "694570000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "694570000000000000000002",
+                  "694570000000000000000003"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "5aafa857e5b5b0001848096c",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock",
+          "_parent": "694570000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5addc7005acfc4001669f275",
+                  "5ab372a310e891001717f0d8",
+                  "5addbf175acfc408fb13965b",
+                  "5aaf8e43e5b5b00015693246"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "5aafa857e5b5b0001848096e",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_barrel",
+          "_parent": "694570000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5aaf9d53e5b5b00015042a52",
+                  "5addbac75acfc400194dbc56"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "5abcbb9fd8ce87001660327a",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_rear",
+          "_parent": "694570000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5abcbb20d8ce87001773e258"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "5addc6a45acfc4001714e045",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount",
+          "_parent": "694570000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5addbfe15acfc4001a5fc58b",
+                  "5addbfef5acfc400185c2857"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    }
+  },
+  "694570000000000000000002": {
+    "itemTplToClone": "5aaf8a0be5b5b00015693243",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 8500,
+    "fleaPriceRoubles": 11000,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "M1A .45-70 Gov 10-round magazine",
+        "shortName": "M1A .45-70 10",
+        "description": "Modified 10-round steel box magazine adapted to feed .45-70 Government cartridges into the M1A."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "694570000000000000000005",
+          "_max_count": 10,
+          "_name": "cartridges",
+          "_parent": "694570000000000000000002",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "4c22baa7918ff03793b0a92f",
+                  "8d02a933231150ef18c66c1b",
+                  "1a1ce7b91d8f4d47e299b78a",
+                  "b95bf5b62d684bc1a5666f54",
+                  "9d192e1e08e9cdec89c586b4",
+                  "a2706c278469074839aad6b0"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    }
+  },
+  "694570000000000000000003": {
+    "itemTplToClone": "5addcce35acfc4001a5fc635",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 15000,
+    "fleaPriceRoubles": 19000,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "M1A .45-70 Gov 20-round magazine",
+        "shortName": "M1A .45-70 20",
+        "description": "Extended 20-round steel box magazine adapted to feed .45-70 Government cartridges into the M1A."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "694570000000000000000006",
+          "_max_count": 20,
+          "_name": "cartridges",
+          "_parent": "694570000000000000000003",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "4c22baa7918ff03793b0a92f",
+                  "8d02a933231150ef18c66c1b",
+                  "1a1ce7b91d8f4d47e299b78a",
+                  "b95bf5b62d684bc1a5666f54",
+                  "9d192e1e08e9cdec89c586b4",
+                  "a2706c278469074839aad6b0"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    }
+  }
+}

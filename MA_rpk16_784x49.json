@@ -1,0 +1,277 @@
+{
+  "697840000000000000000001": {
+    "itemTplToClone": "5beed0f50db834001c062b12",
+    "parentId": "5447bed64bdc2d97278b4568",
+    "handbookParentId": "5b5f79a486f77409407a7f94",
+    "handbookPriceRoubles": 145000,
+    "fleaPriceRoubles": 175000,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "RPK-16 .308 HMG",
+        "shortName": "RPK-16 .308",
+        "description": "Heavy-duty RPK-16 squad automatic weapon rechambered in 7.84x49mm (.308 Marlin Express) for devastating automatic suppressive fire."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "ammoCaliber": "7.84x49mm",
+      "defAmmo": "67c540cfb032bbdb530201b8",
+      "defMagType": "697840000000000000000002",
+      "RecoilForceUp": 115,
+      "RecoilForceBack": 340,
+      "Ergonomics": 42,
+      "Chambers": [
+        {
+          "_id": "697840000000000000000004",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "697840000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "67c540cfb032bbdb530201b8",
+                  "67c540c3d0538d12ec036c08"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "5beed0f50db834001c062b18",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_pistol_grip",
+          "_parent": "697840000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5beec8ea0db834001a6f9dbf",
+                  "5649ad3f4bdc2df8348b4585",
+                  "5649ade84bdc2d1b2b8b4587",
+                  "59e62cc886f77440d40b52a1",
+                  "5a0071d486f77404e23a12b2",
+                  "57e3dba62459770f0c32322b",
+                  "5cf54404d7f00c108840b2ef",
+                  "5b30ac585acfc433000eb79c",
+                  "59e6318286f77444dd62c4cc",
+                  "5cf50850d7f00c056e24104c",
+                  "5cf508bfd7f00c056e24104e",
+                  "5947f92f86f77427344a76b1",
+                  "5947fa2486f77425b47c1a9b",
+                  "5c6bf4aa2e2216001219b0ae",
+                  "5649ae4a4bdc2d1b2b8b4588",
+                  "5998517986f7746017232f7e",
+                  "623c3be0484b5003161840dc",
+                  "628a664bccaab13006640e47",
+                  "628c9ab845c59e5b80768a81",
+                  "5e2192a498a36665e8337386",
+                  "6087e663132d4d12c81fd96b",
+                  "5f6341043ada5942720e2dc5",
+                  "63f4da90f31d4a33b87bd054",
+                  "648ae3e356c6310a830fc291",
+                  "651580dc71a4f10aec4b6056"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "5beed0f50db834001c062b19",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_reciever",
+          "_parent": "697840000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5beec91a0db834001961942d"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "5beed0f50db834001c062b1c",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "697840000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "697840000000000000000002",
+                  "697840000000000000000003"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "5beed0f50db834001c062b1e",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_charge",
+          "_parent": "697840000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6130ca3fd92c473c77020dbd",
+                  "5648ac824bdc2ded0b8b457d"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "5bf2956d0db834001a6f9ff9",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock_001",
+          "_parent": "697840000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5beec8b20db834001961942a",
+                  "649ec87d8007560a9001ab36",
+                  "6761779c48fa5c377e06fc3f"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "5bf29d9d0db834001b095753",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_handguard",
+          "_parent": "697840000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5beec3e30db8340019619424"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "5bf29da70db834001a6f9ffc",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_barrel",
+          "_parent": "697840000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5beec1bd0db834001e6006f3",
+                  "5beec2820db834001b095426"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        }
+      ]
+    }
+  },
+  "697840000000000000000002": {
+    "itemTplToClone": "5bed61680db834001d2c45ab",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 9500,
+    "fleaPriceRoubles": 12000,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "RPK-16 7.84x49mm 35-round magazine",
+        "shortName": "RPK-16 7.84 35",
+        "description": "Modified 35-round polymer magazine adapted to feed 7.84x49mm cartridges into the RPK-16."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "697840000000000000000005",
+          "_max_count": 35,
+          "_name": "cartridges",
+          "_parent": "697840000000000000000002",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "67c540cfb032bbdb530201b8",
+                  "67c540c3d0538d12ec036c08"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    }
+  },
+  "697840000000000000000003": {
+    "itemTplToClone": "5bed625c0db834001c062946",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 28000,
+    "fleaPriceRoubles": 35000,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "RPK-16 7.84x49mm 75-round drum magazine",
+        "shortName": "RPK-16 7.84 75",
+        "description": "Heavy 75-round drum magazine converted for 7.84x49mm ammunition."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "697840000000000000000006",
+          "_max_count": 75,
+          "_name": "cartridges",
+          "_parent": "697840000000000000000003",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "67c540cfb032bbdb530201b8",
+                  "67c540c3d0538d12ec036c08"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    }
+  }
+}

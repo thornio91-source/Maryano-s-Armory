@@ -1,0 +1,186 @@
+{
+  "691000000000000000000001": {
+    "itemTplToClone": "5926bb2186f7744b1c6c6e60",
+    "parentId": "5447b5e04bdc2d62278b4567",
+    "handbookParentId": "5b5f796a86f774093f2ed3c0",
+    "handbookPriceRoubles": 68000,
+    "fleaPriceRoubles": 85000,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "HK MP5/10 10mm Auto Submachine Gun",
+        "shortName": "MP5/10",
+        "description": "Heavy-duty Heckler & Koch MP5/10 submachine gun originally developed for the FBI, chambered in the powerful 10mm Auto cartridge."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "ammoCaliber": "10mm Auto",
+      "defAmmo": "e3f78a76321aaa8a7523cd92",
+      "defMagType": "691000000000000000000002",
+      "bFirerate": 800,
+      "SingleFireRate": 800,
+      "RecoilForceUp": 62,
+      "RecoilForceBack": 215,
+      "Ergonomics": 64,
+      "Chambers": [
+        {
+          "_id": "691000000000000000000004",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "691000000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "e3f78a76321aaa8a7523cd92",
+                  "2cd7fe765b5c4c3d0c658dc0",
+                  "56379d5cf94c8205b6310193",
+                  "e8f5463abdd2b4543ad8d06b"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "5926bb2186f7744b1c6c6e62",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "691000000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "691000000000000000000002",
+                  "691000000000000000000003"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "5926bb2186f7744b1c6c6e63",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_reciever",
+          "_parent": "691000000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5926f2e086f7745aae644231",
+                  "5926c0df86f77462f647f764"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "5926bb2186f7744b1c6c6e65",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_charge",
+          "_parent": "691000000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5926c32286f774616e42de99"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        }
+      ]
+    }
+  },
+  "691000000000000000000002": {
+    "itemTplToClone": "5926c3b286f774640d189b6b",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 5500,
+    "fleaPriceRoubles": 7500,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "HK MP5/10 10mm Auto 30-round magazine",
+        "shortName": "MP5/10 30",
+        "description": "Straight 30-round polymer magazine designed for 10mm Auto ammunition in the HK MP5/10."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "691000000000000000000005",
+          "_max_count": 30,
+          "_name": "cartridges",
+          "_parent": "691000000000000000000002",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "e3f78a76321aaa8a7523cd92",
+                  "2cd7fe765b5c4c3d0c658dc0",
+                  "56379d5cf94c8205b6310193",
+                  "e8f5463abdd2b4543ad8d06b"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    }
+  },
+  "691000000000000000000003": {
+    "itemTplToClone": "5a351711c4a282000b1521a4",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 18000,
+    "fleaPriceRoubles": 24000,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "HK MP5/10 X-5 10mm Auto 50-round drum magazine",
+        "shortName": "X-5 10mm 50",
+        "description": "50-round drum magazine adapted to feed 10mm Auto rounds into the HK MP5/10."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "691000000000000000000006",
+          "_max_count": 50,
+          "_name": "cartridges",
+          "_parent": "691000000000000000000003",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "e3f78a76321aaa8a7523cd92",
+                  "2cd7fe765b5c4c3d0c658dc0",
+                  "56379d5cf94c8205b6310193",
+                  "e8f5463abdd2b4543ad8d06b"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    }
+  }
+}

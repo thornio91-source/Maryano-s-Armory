@@ -1,0 +1,264 @@
+{
+  "695842000000000000000001": {
+    "itemTplToClone": "5bb2475ed4351e00853264e3",
+    "parentId": "5447b5f14bdc2d61278b4567",
+    "handbookParentId": "5b5f78fc86f77409407a7f90",
+    "handbookPriceRoubles": 135000,
+    "fleaPriceRoubles": 165000,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "HK 416A5 5.8x42mm Assault Rifle",
+        "shortName": "HK 416 5.8",
+        "description": "Custom-converted Heckler & Koch HK416A5 assault rifle rechambered for the high-velocity 5.8x42mm DBP cartridge."
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "ammoCaliber": "5.8x42mm",
+      "defAmmo": "6a426637ddc63098d100ae67",
+      "defMagType": "695842000000000000000002",
+      "bFirerate": 850,
+      "SingleFireRate": 850,
+      "RecoilForceUp": 76,
+      "RecoilForceBack": 240,
+      "Ergonomics": 60,
+      "Chambers": [
+        {
+          "_id": "695842000000000000000004",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "695842000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6a426637ddc63098d100ae67",
+                  "6a42662fcb506840dd053827",
+                  "6a42661705016139300b2085",
+                  "6a07208057b2695f9d001e63"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "5bb2475ed4351e00853264e5",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_pistol_grip",
+          "_parent": "695842000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "55d4b9964bdc2d1d4e8b456e",
+                  "571659bb2459771fb2755a12",
+                  "602e71bd53a60014f9705bfa",
+                  "6113c3586c780c1e710c90bc",
+                  "6113cc78d3a39d50044c065a",
+                  "6113cce3d92c473c770200c7",
+                  "5cc9bcaed7f00c011c04e179",
+                  "5bb20e18d4351e00320205d5",
+                  "5bb20e0ed4351e3bac1212dc",
+                  "6193dcd0f8ee7e52e4210a28",
+                  "5d025cc1d7ad1a53845279ef",
+                  "5c6d7b3d2e221600114c9b7d",
+                  "57c55efc2459772d2c6271e7",
+                  "57af48872459771f0b2ebf11",
+                  "57c55f092459772d291a8463",
+                  "57c55f112459772d28133310",
+                  "57c55f172459772d27602381",
+                  "5a339805c4a2826c6e06d73d",
+                  "55802f5d4bdc2dac148b458f",
+                  "5d15cf3bd7ad1a67e71518b2",
+                  "59db3a1d86f77429e05b4e92",
+                  "5fbcbd6c187fea44d52eda14",
+                  "59db3acc86f7742a2c4ab912",
+                  "59db3b0886f77429d72fb895",
+                  "615d8faecabb9b7ad90f4d5d",
+                  "5b07db875acfc40dc528a5f6",
+                  "63f5feead259b42f0b4d6d0f",
+                  "652911675ae2ae97b80fdf3c"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "5bb2475ed4351e00853264e6",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "695842000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "695842000000000000000002",
+                  "695842000000000000000003"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "5bb2475ed4351e00853264e7",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_reciever",
+          "_parent": "695842000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5bb20d53d4351e4502010a69"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "5bb2475ed4351e00853264e8",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock",
+          "_parent": "695842000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5b0800175acfc400153aebd4",
+                  "5bb20e58d4351e00320205d7",
+                  "5947e98b86f774778f1448bc",
+                  "5947eab886f77475961d96c5",
+                  "591aef7986f774139d495f03",
+                  "591af10186f774139d495f0e",
+                  "627254cc9c563e6e442c398f"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "5bb2475ed4351e00853264e9",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_charge",
+          "_parent": "695842000000000000000001",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0faf68d174af02a96260b8",
+                  "56ea7165d2720b6e518b4583",
+                  "55d44fd14bdc2d962f8b456e",
+                  "5ea16d4d5aad6446a939753d",
+                  "5bb20dbcd4351e44f824c04e",
+                  "6033749e88382f4fab3fd2c5",
+                  "5b2240bf5acfc40dc528af69",
+                  "5d44334ba4b9362b346d1948",
+                  "5f633ff5c444ce7e3c30a006",
+                  "651bf5617b3b552ef6712cb7",
+                  "6895bf08e2d16810ba0bf43e"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        }
+      ]
+    }
+  },
+  "695842000000000000000002": {
+    "itemTplToClone": "5c05413a0db834001c390617",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 6000,
+    "fleaPriceRoubles": 8000,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "HK 416 5.8x42mm 30-round polymer magazine",
+        "shortName": "HK 5.8 30",
+        "description": "Modified 30-round magazine adapted to feed 5.8x42mm"
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "695842000000000000000005",
+          "_max_count": 30,
+          "_name": "cartridges",
+          "_parent": "695842000000000000000002",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6a426637ddc63098d100ae67",
+                  "6a42662fcb506840dd053827",
+                  "6a42661705016139300b2085",
+                  "6a07208057b2695f9d001e63"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    }
+  },
+  "695842000000000000000003": {
+    "itemTplToClone": "55d4887d4bdc2d962f8b4570",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 18000,
+    "fleaPriceRoubles": 23000,
+    "addtoTraders": false,
+    "locales": {
+      "en": {
+        "name": "HK 416 5.8x42mm 60-round quad-stack magazine",
+        "shortName": "HK 5.8 60",
+        "description": "High-capacity 60-round magazine converted to feed 5.8x42mm"
+      }
+    },
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "695842000000000000000006",
+          "_max_count": 60,
+          "_name": "cartridges",
+          "_parent": "695842000000000000000003",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6a426637ddc63098d100ae67",
+                  "6a42662fcb506840dd053827",
+                  "6a42661705016139300b2085",
+                  "6a07208057b2695f9d001e63"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    }
+  }
+}
